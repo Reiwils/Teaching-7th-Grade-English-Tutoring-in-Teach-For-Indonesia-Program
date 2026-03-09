@@ -1,0 +1,2 @@
+# Teaching-7th-Grade-English-Tutoring-in-Teach-For-Indonesia-Program
+I volunteered as an English tutor for a 7th-grade class (odd semester) in Batch 2 of 2023. The selection process involved an initial test, and successful applicants were then assigned to the 7th-grade group. Prior to each session, we collaborated to create teaching materials that aligned with the curriculum used in the students' school.
